@@ -1,0 +1,79 @@
+{
+ "PRIM-2": {
+  "source": "CAIN42_RSI_PRIM2_GLOBAL_CONTEXT_2026-12-13/PRIM2_RESULTS.json",
+  "prereg_sha256": "2dec7ab743bdd0e26040488b7bbdeb6e37b76b889537b5f23854ae66636f1021",
+  "seeds": [
+   8926464,
+   8970172,
+   8986204,
+   8982365,
+   8907848,
+   8906034,
+   8902127,
+   8960739,
+   8981989,
+   8933847,
+   8971720,
+   8952580,
+   8951808,
+   8971951,
+   8910502,
+   8956941
+  ],
+  "expected": {
+   "A_count_max": {
+    "synth": 1.0,
+    "random": 0.1797,
+    "match_true": 1.0
+   },
+   "B_count_min": {
+    "synth": 1.0,
+    "random": 0.125,
+    "match_true": 1.0
+   },
+   "C_idx_sum_max": {
+    "synth": 1.0,
+    "random": 0.0234,
+    "match_true": 1.0
+   }
+  }
+ },
+ "XCOMP-1": {
+  "source": "CAIN42_RSI_XCOMP1_TWO_PRIMITIVES_2026-12-13/XCOMP1_RESULTS.json",
+  "prereg_sha256": "6b6e53e4bd31bcb486c89284258c7691d1983fc9d3c0bf9e67e165cf73608bdc",
+  "seeds": [
+   9173660,
+   9181248,
+   9165841,
+   9176410,
+   9130724,
+   9181195,
+   9183078,
+   9107109,
+   9186681,
+   9180987,
+   9176025,
+   9157371,
+   9116054,
+   9147251,
+   9181273,
+   9169537
+  ],
+  "expected": {
+   "X1_count_flip": {
+    "composed": 1.0,
+    "gate_only": 0.0,
+    "global_only": 0.0,
+    "random": 0.0547,
+    "match_true": 1.0
+   },
+   "X2_idxsum_flip": {
+    "composed": 1.0,
+    "gate_only": 0.0,
+    "global_only": 0.0,
+    "random": 0.0078,
+    "match_true": 1.0
+   }
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "schema": "cain42.rfc6962_merkle_manifest.v1",
+ "generated_at": "2026-12-13T16:17:18Z",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study_dir": "CAIN42_V8_REPRO_KIT_PRIM2_XCOMP1_2026-12-13",
+ "key_disclosure": "Signed with an internal FIRME AI CORPORATION Ed25519 key (SIGNING_PUBLIC_KEY.pem). NOT an external CA signature and NOT a statement that the scientific claims are true.",
+ "file_count": 3,
+ "merkle_root": "c0d491eca753118ba5c63bee73ff0b0b4eb521e09df88a62e1dd73fa31571172",
+ "files": [
+  {
+   "path": "README.md",
+   "bytes": 2912,
+   "sha256": "f5d521e3b36f327c109022831eec5b487e4a4db65c808c23038825a63287e434"
+  },
+  {
+   "path": "expected.json",
+   "bytes": 1368,
+   "sha256": "df5a0e143c45178c27885459b1da192e8349934e8896091160a06f9a8086423f"
+  },
+  {
+   "path": "reproduce.py",
+   "bytes": 9437,
+   "sha256": "34ced849a62866be1f702c455529945b04ec05e31707f47cd0840101462d1f39"
+  }
+ ]
+}
